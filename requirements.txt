@@ -1,0 +1,8 @@
+# requirements.txt の内容
+requests==2.31.0
+beautifulsoup4==4.12.2
+#計算用ライブラリ
+numpy==1.26.4
+flet
+#翻訳用ライブラリ
+translate
